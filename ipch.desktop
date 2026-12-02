@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Icon Pack Creator Helper
+Exec=ipch
+Icon=ipch
+Type=Application
+Categories=Graphics;Utility;
+Comment=Criador de pacotes de ícones Linux com Magick++
