@@ -19,7 +19,7 @@ after checking everything, open the terminal where you downloaded/cloned the sou
 chmod +x build_deb.sh
 ./build_deb.sh
 ```
-execute o .deb gerado
+then run the generated .deb.
 
 ### Fedora/Nobara/Ultramarine
 ```bash
